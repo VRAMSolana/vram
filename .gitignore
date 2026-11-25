@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.data.json
+*.data.json.tmp
+vram.dev.json
+vram-files/
+_studio/
+brand/
+.claude/
